@@ -4,6 +4,7 @@ import com.example.demo.entities.*;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.rest.core.config.RepositoryRestConfiguration;
 import org.springframework.data.rest.webmvc.config.RepositoryRestConfigurer;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;
 
 /**
@@ -16,6 +17,7 @@ import org.springframework.web.servlet.config.annotation.CorsRegistry;
  * @version 0.1
  * @since 2023-02-27
  */
+@CrossOrigin
 @Configuration
 public class RestDataConfig implements RepositoryRestConfigurer {
 
