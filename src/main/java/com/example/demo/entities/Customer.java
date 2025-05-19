@@ -64,7 +64,7 @@ public class Customer {
     @Column(name = "customer_last_name", nullable = false)
     private String lastName;
 
-    @Column(name = "last_udpate", nullable = false)
+    @Column(name = "last_update", nullable = false)
     @UpdateTimestamp
     private Date last_update;
 

@@ -39,14 +39,14 @@ public class BootstrapData implements CommandLineRunner {
     @Override
     public void run(String... args) throws Exception {
         Set<Customer> customersToAdd = new HashSet<>(customerRepository.findAll());
-        List<String> firstName = List.of("Customer 1", "Customer 2", "Customer 3", "Customer 4", "Customer 5");
+        List<String> firstNames = List.of("John", "Jacob", "Jingle", "Heimer", "Schmidt");
 
-        while (customersToAdd.size() < 6) {
-            String firstName = firstName.get(customersToAdd.size());
+        while (customersToAdd.size() < 5) {
+            String firstName = firstNames.get(customersToAdd.size());
             Customer customer = new Customer();
             customer.setFirstName(firstName);
-            customer.setLastName("Last Name");
-            customer.setPhone("000-000-0000");
+            customer.setLastName("Doe");
+            customer.setPhone("(555) 555-5555");
             customer.setAddress("00 Main St");
             customer.setPostal_code("00000");
             Set<Division> divisions = new HashSet<>(divisionRepository.findAll());

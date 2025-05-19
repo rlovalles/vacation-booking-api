@@ -38,7 +38,7 @@ public class Vacation {
     @Column(name = "image_url", nullable = false)
     private String image_URL;
 
-    @Column(name = "last_udpate", nullable = false)
+    @Column(name = "last_update", nullable = false)
     @UpdateTimestamp
     private Date last_update;
 
