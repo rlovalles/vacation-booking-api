@@ -39,9 +39,9 @@ public class BootstrapData implements CommandLineRunner {
     @Override
     public void run(String... args) throws Exception {
         Set<Customer> customersToAdd = new HashSet<>(customerRepository.findAll());
-        List<String> firstNames = List.of("Customer 1", "Customer 2", "Customer 3", "Customer 4", "Customer 5");
+        List<String> firstNames = List.of("Customer 1", "Customer 2", "Customer 3", "Customer 4", "Customer 5", "Customer 6");
 
-        while (customersToAdd.size() < 5) {
+        while (customersToAdd.size() < 6) {
             String firstName = firstNames.get(customersToAdd.size());
             Customer customer = new Customer();
             customer.setFirstName(firstName);
