@@ -1,6 +1,6 @@
 # Vacation Booking API
 
-Spring Boot REST backend for a travel booking app. Built for my WGU coursework to replace a legacy backend behind an existing Angular front end.
+Spring Boot REST backend for a travel booking app. Built to replace a legacy backend behind an existing Angular front end.
 
 ## What it does
 
@@ -38,15 +38,13 @@ Java 17, Spring Boot 3.3, Spring Data JPA, Spring Data REST, Lombok, MySQL, Mave
 
 ## Running it
 
-Built in WGU's lab environment and tested locally. Everything needed to run it is in this repo: the Spring backend, the Angular front end, and the database script.
+Built in a lab environment and tested locally. Everything needed to run it is in this repo: the Spring backend, the Angular front end, and the database script.
 
 ### Requirements
 
 - Java 17
 - MySQL Server and MySQL Workbench
 - Node.js
-
-### Steps
 
 ### Steps
 
