@@ -11,12 +11,12 @@ Spring Boot REST backend for a travel booking app. Built for my WGU coursework t
 
 ## Structure
 
-- `entities`: JPA entities and the `StatusType` enum
-- `dao`: repositories extending `JpaRepository`, with cross-origin support
-- `services`: `Purchase`, `PurchaseResponse`, and the checkout service
-- `controllers`: `CheckoutController`
-- `config`: Spring Data REST config
-- `bootstrap`: sample customer data
+- entities: JPA entities and the StatusType enum
+- dao: repositories extending JpaRepository, with cross-origin support
+- services: Purchase, PurchaseResponse, and the checkout service
+- controllers: CheckoutController
+- config: Spring Data REST config
+- bootstrap: sample customer data
 
 ## Screenshots
 
@@ -38,4 +38,20 @@ Java 17, Spring Boot 3.3, Spring Data JPA, Spring Data REST, Lombok, MySQL, Mave
 
 ## Running it
 
-Needs the course's MySQL database (`full-stack-ecommerce`) and the WGU Angular front end. Connection settings are in `application.properties`. The API runs at `http://localhost:8080/api`.
+Built in WGU's lab environment and tested locally. Everything needed to run it is in this repo: the Spring backend, the Angular front end, and the database script.
+
+### Requirements
+
+- Java 17
+- MySQL Server and MySQL Workbench
+- Node.js
+
+### Steps
+
+### Steps
+
+1. In MySQL Workbench, run database/create_and_populate_db.sql. It creates the full-stack-ecommerce database and the ecommerceapp user.
+2. Start this app in IntelliJ. The API runs at http://localhost:8080/api.
+3. In the frontend folder, run npm install, then npx ng serve, and open http://localhost:4200.
+
+Keep the Spring app and the Angular app running at the same time. Connection settings are in application.properties.
